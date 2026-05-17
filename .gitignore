@@ -1,0 +1,52 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+*.egg
+*.egg-info/
+dist/
+build/
+eggs/
+parts/
+var/
+sdist/
+develop-eggs/
+.installed.cfg
+lib/
+lib64/
+
+# Virtual environments
+venv/
+.venv/
+env/
+ENV/
+
+# Telemetría grabada — no subir datos de misión
+TELEM_*.csv
+FLIGHT_*.csv
+*.telem
+
+# Configuración local del usuario
+config_local.py
+*.local.json
+
+# Windows
+Thumbs.db
+Desktop.ini
+
+# macOS
+.DS_Store
+
+# VS Code
+.vscode/
+*.code-workspace
+
+# PyQt6 compiled resources
+*.qrc
+*_rc.py
+
+# Logs
+*.log
+logs/
